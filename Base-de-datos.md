@@ -23,7 +23,7 @@
 - [Curso](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#curso)
 
 ## DER (Diagrama Entidad Relación)
-![](https://github.com/ET12DE1Computacion/Secretaria2/blob/master/doc/Database/der_06-11-19.png)
+![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/db/secretaria_v1.png)
 
 ***
 
