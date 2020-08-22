@@ -1,26 +1,26 @@
 #  Entidades
 
 ## Faltas
-- [TipoAusencia](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#tipoausencia)
-- [TipoFalta](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#tipofalta)
-- [Falta](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#falta)
-- [AsistenciaCurso](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#asistenciacurso)
+- [TipoAusencia](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipoausencia)
+- [TipoFalta](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipofalta)
+- [Falta](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#falta)
+- [AsistenciaCurso](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#asistenciacurso)
 
 ## Datos Personales
-- [TipoDocumento](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#tipodocumento)
-- [Nacionalidad](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#nacionalidad)
-- [Domicilio](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#domicilio)
-- [Localidad](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#localidad)
-- [Persona](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#persona)
+- [TipoDocumento](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipodocumento)
+- [Nacionalidad](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#nacionalidad)
+- [Domicilio](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#domicilio)
+- [Localidad](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#localidad)
+- [Persona](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#persona)
 
 ## Secretaría
-- [Seguimiento](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#seguimiento)
-- [AptoMedico](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#aptomedico)
-- [Tutor](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#tutor)
-- [TipoTutor](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#tipotutor)
-- [Alumno](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#alumno)
-- [Cursada](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#cursada)
-- [Curso](https://github.com/ET12DE1Computacion/Secretaria2/wiki/Base-de-datos#curso)
+- [Seguimiento](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#seguimiento)
+- [AptoMedico](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#aptomedico)
+- [Tutor](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tutor)
+- [TipoTutor](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipotutor)
+- [Alumno](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#alumno)
+- [Cursada](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#cursada)
+- [Curso](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#curso)
 
 ## DER (Diagrama Entidad Relación)
 ![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/db/secretaria_v1.png)
