@@ -1,5 +1,5 @@
 ## Pantalla Alumno
-![](https://github.com/ET12DE1Computacion/Secretaria2/blob/master/docs/Pantallas/Alumno.png)
+![](https://github.com/ET12DE1Computacion/Secretaria/blob/master/docs/Pantallas/Alumno.png)
 
 ## Alumno Alta
 ![](https://github.com/ET12DE1Computacion/Secretaria2/blob/master/docs/Pantallas/Alumno_Alta.png)
