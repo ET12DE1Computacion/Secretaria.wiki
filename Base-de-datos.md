@@ -142,22 +142,6 @@ En esta tabla representa el apto medico del alumno .
 #### Relaciones
 - **legajo** Es la FK de la tabla, y la PK de la tabla Alumno.
 
-## Tutor
-En esta tabla representa al tutor.
-#### Atributos
-- **idPersona:** Es el atributo que identifica a la persona.
-- **legajo:** Es el atributo que contiene el legajo.
-- **idTipoTutor:** Es el atributo identifica al tutor.
-#### Relaciones
-- **legajo** Es una FK de la tabla, y la PK de la tabla Alumno.
-- **IdPersona** Es una FK de la tabla, y la PK de la tabla Persona.
-- **idTipoTutor** es una FK de la tabla, y la PK de la tabla tipoTutor.
-
-## tipoTutor
-En esta tabla representa el tipo de tutor.
-#### Atributos
-- **tipoTutor:** Es el atributo que contiene al tutor legal del alumno.
-- **idTipoTutor:** Es el atributo identifica al tutor.
 
 ## Alumno
 En esta tabla representa a un alumno.
