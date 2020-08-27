@@ -28,6 +28,7 @@
 ***
 
 # Faltas
+
 ## TipoAusencia
 En esta tabla se almacenan los tipos de ausencias que se refiere a las llegadas tarde, ausencia con presencia, etc.
 #### Atributos
