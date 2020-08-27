@@ -31,9 +31,9 @@
 ## TipoAusencia
 En esta tabla se almacenan los tipos de ausencias que se refiere a las llegadas tarde, ausencia con presencia, etc.
 #### Atributos
-- **idTipoAusencia:** Es el atributo con la que se identifica la ausencia.
-- **tipoAusencia:** Es el tipo se ausencia que puede tener el alumno.
-- **falta:** Es la falta expresada en decimales o enteros.
+- **idTipoAusencia:** Es el atributo con la que se identifica la ausencia, este atributo es la PK de esta tabla y es un TINYINT o un byte en la clase.
+- **tipoAusencia:** Es el tipo de ausencia que puede tener el alumno, este atributo es un VARCHAR de 30 caracteres y seria un string en la clase.
+- **falta:** Es la falta expresada en decimales o enteros y este atributo seria un FLOAT en la clase y en la tabla .
 
 ## Falta
 En esta tabla se almacenan las faltas del alumno y almacenando: la fecha de la falta, el tipo de falta, si esta justificada, el tipo de ausencia y el legajo del alumno.
