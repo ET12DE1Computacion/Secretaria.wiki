@@ -1,6 +1,6 @@
 #  Entidades
 
-## Faltas
+## Faltasssss
 - [TipoAusencia](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipoausencia)
 - [TipoFalta](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipofalta)
 - [Falta](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#falta)
