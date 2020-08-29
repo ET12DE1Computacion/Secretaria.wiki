@@ -37,69 +37,70 @@ En esta tabla se almacenan los tipos de ausencias que se refiere a las llegadas 
 ## Falta
 En esta tabla se almacenan las faltas del alumno y almacenando: la fecha de la falta, el tipo de falta, si esta justificada, el tipo de ausencia y el legajo del alumno.
 #### Atributos
-
 - **folio:** Es el atributo con el cual se identificara al folio, es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
 - **libro:** Es el atributo con el cual identificaremos al libro, es una pfK y debe ser un SMALLINT en la tabla y un SHORT en la clase.
 - **idTipoFalta:** Es el atributo con el cual se identificara al tipo de falta. es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
 - **idTipoAusencia:** Es el atributo que identifica el tipo de ausencia, esta es una FK y debe ser un TINYINT en la tabla y un BYTE en la clase.
-- **fecha:** Es la fecha de la falta. esta es una PK y debe ser un DATE en la tabla y un Datetime.day en la clase 
+- **fecha:** Es la fecha de la falta. esta es una PK y debe ser un DATE en la tabla y un Datetime.day en la clase.
 - **idCurso:** Es el atributo con le cual se identificara al curso, este es una FK y debe ser TINYINT en la tabla y un byte en la clase.
 - **valorFalta:** Es la falta expresada con un valor numerico flotante tanto en la tabla como en la clase.
 - **justificada:** Esta expresa si la falta esta justificada o no.
 #### Relaciones
-- **Legajo:** Es una FK en esta tabla, y PK en la tabla de alumnos.
-- **idTipoFalta:** Es una FK en esta tabla, y PK en la tabla tipoFalta. 
-- **idTipoAusencia:** Es una FK en esta tabla, y una PK en la tabla tipoAusencia.
+- **idTipoFalta:** Es una pfK en esta tabla y una PK en la tabla tipoFalta. 
+- **idTipoAusencia:** Es una FK en esta tabla y una PK en la tabla tipoAusencia.
+- **libro:** Es una pfK en esta tabla y una PK en la tabla Alumno.
+- **folio:** Es una pfK en esta tabla y una PK en la tabla Alumno.
+- **idCurso:** Es una FK en esta tabla y una PK en la tabla Curso.
 
 ## TipoFalta
 En esta tabla se almacena los tipos de falta esto se refiere a que materia falto el alumno.
 #### Atributos
-- **idTipoFalta:** Es el atributo que identifica el tipo de falta.
-- **tipoFalta:** Es el atributo que expresa la falta.
+- **idTipoFalta:** Es el atributo que identifica el tipo de falta, es una PK y y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **tipoFalta:** Es el atributo que expresa la falta, este atributo es un VARCHAR de 20 caracteres y seria un string en la clase.
 
 ## AsistenciaCurso
 En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
 #### Atributos
-- **idCurso:** Es el atributo que identifica al curso.
-- **fecha:** Es el atributo que contiene la fecha en la que se tomo lista.
-- **idTipoFalta:** Es el atributo que contiene si falto o no falto.
+- **idCurso:** Es el atributo que identifica al curso, este es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **fecha:** Es el atributo que contiene la fecha en la que se tomo lista. esta es una PK y debe ser un DATE en la tabla y un Datetime.day en la clase.
+- **idTipoFalta:** Es el atributo que contiene si falto o no falto, este es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
 #### Relaciones
-- **idCurso:** Es una FK en esta tabla, y es PK en la tabla Curso.
-- **idTipoFalta:** Es un FK en esta tabla, y es PK en la tabla de tipoFalta. 
+- **idCurso:** Es una pfK en esta tabla, y es PK en la tabla Curso.
+- **idTipoFalta:** Es un pfK en esta tabla, y es PK en la tabla de tipoFalta. 
 
 
 # Datos Personales
 ## TipoDocumento
 En esta tabla se almacena el tipo de documento que posee la persona.
 #### Atributos
-- **idTipoDocumento:** Es el atributo que contiene el documento expresado con valor numérico.
-- **tipoDocumento:** Es el atributo que representa si el documento es un pasaporte, DNI, Etc.
+- **idTipoDocumento:** Es el atributo que contiene el documento expresado con valor numérico del alumno, este es una PK y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **tipoDocumento:** Es el atributo que representa si el documento es un pasaporte, DNI, Etc, este debe ser un VARCHAR de 45 caracteres y seria un string en la clase.
 
 ## Nacionalidad
 En esta tabla se almacena la nacionalidad de los alumnos.
 #### Atributos
-- **idNacionalidad:** Es el atributo que identifica la nacionalidad.
-- **Nacionalidad:** Es el atributo que contiene la nacionalidad.
+- **idNacionalidad:** Es el atributo que identifica la nacionalidad, esta es una PK y debe ser un TINYINT en la tabla y un BYTE en la clase.  
+- **Nacionalidad:** Es el atributo que contiene la nacionalidad, esta debe ser un VARCHAR de 45 caracteres y seria un string en la clase.
 
 ## Domicilio
 En esta tabla contiene el lugar en el que esta actualmente viviendo la persona el domicilio.
 #### Atributos
-- **idDomicilio:** Es el atributo que identifica el Domicilio.
-- **calle:** Es el atributo que contiene la calle en la que esta ubicado el domicilio.
-- **altura:** Es el atributo que contiene la Altura en la que esta ubicado el domicilio .
-- **piso:** Es el atributo que indica el piso del departamento de la persona.
-- **departamento:** Es el atributo que contiene el departamento de la persona.
-- **codigoPostal:** Es el atributo que contiene el código postal del domicilio. 
-- **observacionDomicilio:** Especificación del sub domicilio en casos puntuales.
-- **idLocalidad:** Es el atributo que identifica la localidad.
+- **idDomicilio:** Es el atributo que identifica el Domicilio, este es una PK y debe ser un INTEGER en la tabla y un INT16 en la clase.
+- **calle:** Es el atributo que contiene la calle en la que esta ubicado el domicilio, este debe ser un VARCHAR de 45 caracteres y seria un string en la clase.
+- **altura:** Es el atributo que contiene la Altura en la que esta ubicado el domicilio, este debe ser un INTEGER UNSIGNED en la tabla y debe ser un INT16 en la clase.
+- **piso:** Es el atributo que indica el piso del departamento de la persona, este debe ser TINYINT UNSIGNED en la tabla y un BYTE en la clase.  
+- **departamento:** Es el atributo que contiene el departamento de la persona, este es un CHAR de 3 caracteres en la tabla y en la clase.
+- **codigoPostal:** Es el atributo que contiene el código postal del domicilio, este es un CHAR de 8 caracteres en la tabla y en la clase. 
+- **observacion:** Especificación del domicilio en casos puntuales, este es un VARCHAR de 60 caracteres en la tabla y un string en la clase.
+- **idLocalidad:** Es el atributo que identifica la localidad del alumno, esta es una FK y debe ser un TINYINT en la tabla y un BITY en la clase.
 #### Relaciones
 - **idLocalidad** Es el FK de esta tabla, y el PK de la tabla localidad.
 
 ## Localidad
 En esta tabla contiene La localidad en la que se encuentra el domicilio de la persona.
 #### Atributos
-- **idLocalidad:** Es el atributo que identifica la localidad.
-- **localidad:** Es el atributo que contiene la localidad.
+- **idLocalidad:** Es el atributo que identifica la localidad, esta es una PK y debe ser un TINYINT en la tabla y un BYTE en la calse.
+- **localidad:** Es el atributo que contiene la localidad, este debe ser un VARCHAR de 45 caracteres y un STRING en la clase.
 
 ## Persona
 En esta tabla representa a una individuo de la raza humana.
