@@ -38,14 +38,14 @@ En esta tabla se almacenan los tipos de ausencias que se refiere a las llegadas 
 En esta tabla se almacenan las faltas del alumno y almacenando: la fecha de la falta, el tipo de falta, si esta justificada, el tipo de ausencia y el legajo del alumno.
 #### Atributos
 
-- **folio:**
-- **libro:**
-- **idTipoFalta:** Es el atributo que identifica el tipo de falta.
-- **idTipoAusencia:** Es el atributo que identifica el tipo de ausencia.
-- **fecha:** Es la fecha de la falta.
-- **idCurso:**
-- **valorFalta:** Es la falta expresada con un valor numerico flotante.
-- **justificada:** Expresa si la falta esta justificada o no.
+- **folio:** Es el atributo con el cual se identificara al folio, es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **libro:** Es el atributo con el cual identificaremos al libro, es una pfK y debe ser un SMALLINT en la tabla y un SHORT en la clase.
+- **idTipoFalta:** Es el atributo con el cual se identificara al tipo de falta. es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **idTipoAusencia:** Es el atributo que identifica el tipo de ausencia, esta es una FK y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **fecha:** Es la fecha de la falta. esta es una PK y debe ser un DATE en la tabla y un Datetime.day en la clase 
+- **idCurso:** Es el atributo con le cual se identificara al curso, este es una FK y debe ser TINYINT en la tabla y un byte en la clase.
+- **valorFalta:** Es la falta expresada con un valor numerico flotante tanto en la tabla como en la clase.
+- **justificada:** Esta expresa si la falta esta justificada o no.
 #### Relaciones
 - **Legajo:** Es una FK en esta tabla, y PK en la tabla de alumnos.
 - **idTipoFalta:** Es una FK en esta tabla, y PK en la tabla tipoFalta. 
