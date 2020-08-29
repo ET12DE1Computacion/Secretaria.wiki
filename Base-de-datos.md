@@ -70,6 +70,7 @@ En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
 
 
 # Datos Personales
+
 ## TipoDocumento
 En esta tabla se almacena el tipo de documento que posee la persona.
 #### Atributos
@@ -105,11 +106,9 @@ En esta tabla contiene La localidad en la que se encuentra el domicilio de la pe
 ## Persona
 En esta tabla representa a una individuo de la raza humana.
 #### Atributos
-- **idPersona:** Es el atributo que identifica a la persona.
 - **idTipoDocumento:** Es el atributo que identifica al tipo de documento.
 - **nmrDocumento:** Es el atributo que contiene el numero d documento .
 - **idNacionalidad:** Es el atributo que identifica la nacionalidad de la persona.
-- **idDominioMail:** Es el atributo que identifica el dominio del mail de la persona.
 - **nombre:** Es el atributo que contiene el nombre de la persona. 
 - **apellido:** Esel atributo que contiene el apellido de la persona.
 - **nacimiento:** Es el atributo que contiene la fecha del nacimiento de la persona.
