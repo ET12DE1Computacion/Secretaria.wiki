@@ -16,8 +16,6 @@
 ## Secretaría
 - [Seguimiento](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#seguimiento)
 - [AptoMedico](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#aptomedico)
-- [Tutor](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tutor)
-- [TipoTutor](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#tipotutor)
 - [Alumno](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#alumno)
 - [Cursada](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#cursada)
 - [Curso](https://github.com/ET12DE1Computacion/Secretaria/wiki/Base-de-datos#curso)
