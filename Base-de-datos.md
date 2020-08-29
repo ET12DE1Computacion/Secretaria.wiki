@@ -37,11 +37,14 @@ En esta tabla se almacenan los tipos de ausencias que se refiere a las llegadas 
 ## Falta
 En esta tabla se almacenan las faltas del alumno y almacenando: la fecha de la falta, el tipo de falta, si esta justificada, el tipo de ausencia y el legajo del alumno.
 #### Atributos
-- **legajo:** Es el atributo con el que identifica el legajo del alumno.
+
+- **folio:**
+- **libro:**
 - **idTipoFalta:** Es el atributo que identifica el tipo de falta.
 - **idTipoAusencia:** Es el atributo que identifica el tipo de ausencia.
 - **fecha:** Es la fecha de la falta.
-- **falta:** Es la falta expresada con valor numerico.
+- **idCurso:**
+- **valorFalta:** Es la falta expresada con un valor numerico flotante.
 - **justificada:** Expresa si la falta esta justificada o no.
 #### Relaciones
 - **Legajo:** Es una FK en esta tabla, y PK en la tabla de alumnos.
