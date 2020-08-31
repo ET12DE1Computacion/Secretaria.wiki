@@ -46,11 +46,11 @@ En esta tabla se almacenan las faltas del alumno y almacenando: la fecha de la f
 - **valorFalta:** Es la falta expresada con un valor numerico flotante tanto en la tabla como en la clase.
 - **justificada:** Esta expresa si la falta esta justificada o no.
 #### Relaciones
-- **idTipoFalta:** Es con la cual identificaremos el tipo de falta, esta es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase. 
-- **idTipoAusencia:** Es con la cual identificaremos el tipo de ausencia, esta es una FK y debe ser un TINYINT en la tabla y un BYTE en la clase.
-- **libro:** Es con el cual identificaremos el libro al que pertenece el alumno, esta es una pfK y debe ser un SMALLINT en la tabla y un SHORT en la clase.
-- **folio:** Es con el cual identificares el folio del alumno, esta es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
-- **idCurso:** Es con la cual identificaremos al curso, esta es una FK y deber ser un TINYINT en la tabla y un BYTE en la clase.
+- **idTipoFalta:** Es una pfK en esta tabla y una PK en la tabla Alumno.
+- **idTipoAusencia:** Es una FK en esta tabla y una PK en la tabla TipoAusencia.
+- **libro:** Es una pfK en esta tabla y una PK en la tabla Alumno.
+- **folio:** Es una pfK en esta tabla y una PK en la tabla Alumno.
+- **idCurso:** es una FK en esta tabla y una PK en la tabla Curso.
 
 ## TipoFalta
 En esta tabla se almacena los tipos de falta esto se refiere a que materia falto el alumno.
@@ -115,7 +115,6 @@ En esta tabla representa a una individuo de la raza humana.
 - **telefono2:** Es otro numero telefónico de la persona, este debe ser es un BIGINT en la tabla y un LONG en la clase. 
 - **mail:** Es mail de la persona, este deber ser un VARCHAR de 60 caracteres en la tabla y un string en la clase.
 - **idDomicilio:** es el atributo que identifica el domicilio de la persona, esta es una FK y debe ser un INTEGER en la tabla y debe ser un INT16 en la clase.  
-
 #### Relaciones
 - **idTipoDocumento** Es una pfK de esta tabla, y una PK de la tabla tipoDocumento.
 - **idDomicilio** Es un FK en esta tabla, y una PK de la tabla Domicilio.
@@ -126,50 +125,51 @@ En esta tabla representa a una individuo de la raza humana.
 ## Seguimiento
 En esta tabla almacena los eventos del alumno ejemplo un apercibimiento, un premio recibido por participar en una feria de ciencias.
 #### Atributos
-- **libro:**
-- **folio:**
-- **observacion:** Es el atributo que contiene la descripción del evento del alumno .
-- **fecha:** Es el atributo que contiene la fecha.
+- **folio:** Es el atributo con el cual se identificara al folio del alumno, es una pfK y debe ser un TINYINT UNSIGNED en la tabla y un BYTE en la clase.
+- **libro:** Es el atributo con el cual identificaremos al libro del alumno, es una pfK y debe ser un SMALLINT UNSIGNERD en la tabla y un SHORT en la clase.
+- **observacion:** Es el atributo que contiene la descripción del evento del alumno, este debe ser un VARCHAR 250 caracteres en la tabla y un STRING en la clase.
+- **fecha:** Es el atributo que contiene la fecha del seguimiento, esta deber ser un DATE en la tabla y un DATETIME en la clase.
 #### Relaciones
-- **legajo** Es la FK de la tabla, y la PK de la tabla Alumno.
+- **libro:** Esta es una pfK en esta tabla y una PK en la tabla Alumno.
+- **folio:** Esta es una pfK en esta tabla y una PK en la tabla Alumno.
 
 ## AptoMedico
 En esta tabla representa el apto medico del alumno .
 #### Atributos
-- **idApto:** Es el atributo que identifica el Apto medico.
-- **legajo:** Es el atributo que contiene el legajo.
-- **presentacion:** Es el atributo contiene la fecha en la que el alumno presento el apto medico.
+- **folio:** Es el atributo con el cual se identificara al folio del alumno, es una pfK y debe ser un TINYINT UNSIGNED en la tabla y un BYTE en la clase.
+- **libro:** Es el atributo con el cual identificaremos al libro del alumno, es una pfK y debe ser un SMALLINT UNSIGNERD en la tabla y un SHORT en la clase.
 - **vencemiento:** Es el atributo que contiene la fecha de vencimiento del apto medico.
-- **observación:** Es el atributo que indica si el alumno posee alguna impedimento que lo limite a la hora de hacer ed.fisica.
 #### Relaciones
-- **legajo** Es la FK de la tabla, y la PK de la tabla Alumno.
-
+- **libro:** Esta es una pfK en esta tabla y una PK en la tabla Alumno.
+- **folio:** Esta es una pfK en esta tabla y una PK en la tabla Alumno.
 
 ## Alumno
 En esta tabla representa a un alumno.
 #### Atributos
-- **legajo:** Es el atributo que representa el legajo del alumno.
-- **idPersona:** Es el atributo identifica a la persona.
+- **idTipoDocumento:** Es el atributo que identifica a la persona.
+- **nroDocumento:** Es el atributo que identificara el nro de documento de la persona.
 - **idCursoActual:** Es el atributo que identifica al curso actual.
-- **libro:** Es el libro en la que se encuentra el alumno.
-- **folio:** Es la hoja en la que se encuentra el alumno
+- **folio:** Es el atributo con el cual se identificara al folio del alumno, es una pfK y debe ser un TINYINT UNSIGNED en la tabla y un BYTE en la clase.
+- **libro:** Es el atributo con el cual identificaremos al libro del alumno, es una pfK y debe ser un SMALLINT UNSIGNERD en la tabla y un SHORT en la clase.
 #### Relaciones
-- **IdPersona** Es la FK de la tabla, y la PK de la tabla Persona.
+
 
 ## Cursada
 En esta tabla almacena los cursos por los cuales paso el alumno.
 #### Atributos
-- **legajo:** Es el atributo que representa el legajo del alumno.
-- **fecha:** Es el atributo que representa la fecha de cursada.
-- **idCurso:** Es el atributo que identifica al curso.
-- **cicloElectivo:** Es el ciclo electivo en el que cursa el alumno.
+- **folio:** Es el atributo con el cual se identificara al folio del alumno, es una pfK y debe ser un TINYINT UNSIGNED en la tabla y un BYTE en la clase.
+- **libro:** Es el atributo con el cual identificaremos al libro del alumno, es una pfK y debe ser un SMALLINT UNSIGNERD en la tabla y un SHORT en la clase.
+- **Inscripcion:** Es el atributo que representa la fecha de cursada, esta es la PK y debe ser un DATE en la tabla y un DateTIME en la clase.
+- **idCurso:** Es el atributo que identifica al curso. esta es la FK y debe ser UN TINYINT en la tabla y un BYTE en la clase.
+- **cicloElectivo:** Es el ciclo electivo en el que cursa el alumno, esta debe ser un SMALLINT en la tabla Y un SHORT en la clase.
 #### Relaciones
-- **legajo** Es una FK de la tabla, y la PK de la tabla Alumno.
+- **libro:** Esta es una pfK en esta tabla y una PK en la tabla Alumno.
+- **folio:** Esta es una pfK en esta tabla y una PK en la tabla Alumno.
 - **Idcurso** Es una FK de la tabla, y la PK de la tabla Curso.
 
 ## Curso
 Esta tabla Representa un curso.
 #### Atributos
-- **idCurso:** Es el atributo que identifica el curso.
-- **anio:** Es el atributo que representa el año del curso.
-- **division:** Es el atributo que representa la división del curso.
+- **idCurso:** Es el atributo que identifica el curso, esta es una PK y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **anio:** Es el atributo que representa el año del curso. este atributo debe ser un TINYINT UNSIGNED en la tabla y un BYTE en la clase.
+- **division:** Es el atributo que representa la división del curso, este atributo debe ser un TINYINT UNSIGNED en la tabla y un BYTE en la clase.
