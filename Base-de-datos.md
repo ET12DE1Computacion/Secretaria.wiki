@@ -41,16 +41,16 @@ En esta tabla se almacenan las faltas del alumno y almacenando: la fecha de la f
 - **libro:** Es el atributo con el cual identificaremos al libro, es una pfK y debe ser un SMALLINT en la tabla y un SHORT en la clase.
 - **idTipoFalta:** Es el atributo con el cual se identificara al tipo de falta. es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
 - **idTipoAusencia:** Es el atributo que identifica el tipo de ausencia, esta es una FK y debe ser un TINYINT en la tabla y un BYTE en la clase.
-- **fecha:** Es la fecha de la falta. esta es una PK y debe ser un DATE en la tabla y un Datetime.day en la clase.
+- **fecha:** Es la fecha de la falta. esta es una PK y debe ser un DATE en la tabla y un Datetime en la clase.
 - **idCurso:** Es el atributo con le cual se identificara al curso, este es una FK y debe ser TINYINT en la tabla y un byte en la clase.
 - **valorFalta:** Es la falta expresada con un valor numerico flotante tanto en la tabla como en la clase.
 - **justificada:** Esta expresa si la falta esta justificada o no.
 #### Relaciones
-- **idTipoFalta:** Es una pfK en esta tabla y una PK en la tabla tipoFalta. 
-- **idTipoAusencia:** Es una FK en esta tabla y una PK en la tabla tipoAusencia.
-- **libro:** Es una pfK en esta tabla y una PK en la tabla Alumno.
-- **folio:** Es una pfK en esta tabla y una PK en la tabla Alumno.
-- **idCurso:** Es una FK en esta tabla y una PK en la tabla Curso.
+- **idTipoFalta:** Es con la cual identificaremos el tipo de falta, esta es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase. 
+- **idTipoAusencia:** Es con la cual identificaremos el tipo de ausencia, esta es una FK y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **libro:** Es con el cual identificaremos el libro al que pertenece el alumno, esta es una pfK y debe ser un SMALLINT en la tabla y un SHORT en la clase.
+- **folio:** Es con el cual identificares el folio del alumno, esta es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **idCurso:** Es con la cual identificaremos al curso, esta es una FK y deber ser un TINYINT en la tabla y un BYTE en la clase.
 
 ## TipoFalta
 En esta tabla se almacena los tipos de falta esto se refiere a que materia falto el alumno.
@@ -62,12 +62,11 @@ En esta tabla se almacena los tipos de falta esto se refiere a que materia falto
 En esta tabla se almacena las asistencias tomadas en el curso a los alumnos.
 #### Atributos
 - **idCurso:** Es el atributo que identifica al curso, este es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
-- **fecha:** Es el atributo que contiene la fecha en la que se tomo lista. esta es una PK y debe ser un DATE en la tabla y un Datetime.day en la clase.
+- **fecha:** Es el atributo que contiene la fecha en la que se tomo lista. esta es una PK y debe ser un DATE en la tabla y un Datetime en la clase esta debe ser modificada para almacenar solo la facha sin las horas.
 - **idTipoFalta:** Es el atributo que contiene si falto o no falto, este es una pfK y debe ser un TINYINT en la tabla y un BYTE en la clase.
 #### Relaciones
 - **idCurso:** Es una pfK en esta tabla, y es PK en la tabla Curso.
 - **idTipoFalta:** Es un pfK en esta tabla, y es PK en la tabla de tipoFalta. 
-
 
 # Datos Personales
 
@@ -106,28 +105,29 @@ En esta tabla contiene La localidad en la que se encuentra el domicilio de la pe
 ## Persona
 En esta tabla representa a una individuo de la raza humana.
 #### Atributos
-- **idTipoDocumento:** Es el atributo que identifica al tipo de documento.
-- **nmrDocumento:** Es el atributo que contiene el numero d documento .
-- **idNacionalidad:** Es el atributo que identifica la nacionalidad de la persona.
-- **nombre:** Es el atributo que contiene el nombre de la persona. 
-- **apellido:** Esel atributo que contiene el apellido de la persona.
-- **nacimiento:** Es el atributo que contiene la fecha del nacimiento de la persona.
-- **telefono1:** Es el  numero telefónico de la persona.
-- **telefono2:** Es otro numero telefónico de la persona.
-- **mail:** Es mail de la persona.
-- **idDomicilio:** es el atributo que identifica el domicilio
+- **idTipoDocumento:** Es el atributo que identifica al tipo de documento, esta es una pfK y debe ser un TINYINT en la tabla y un BYTE en la calse.
+- **nrDocumento:** Es el atributo que contiene el numero d documento, esta es la PK y debe ser un INTEGER en la tabla y debe ser un INT16 en la clase.  
+- **idNacionalidad:** Es el atributo que identifica la nacionalidad de la persona, es una FK y debe ser un TINYINT en la tabla y un BYTE en la calse.
+- **nombre:** Es el atributo que contiene el nombre de la persona, esta debe ser un VARCHAR de 45 caracteres en la tabla y un string en la clase. 
+- **apellido:** Esel atributo que contiene el apellido de la persona, esta debe ser un VARCHAR de 45 caracteres en la tabla y un string en la clase.  
+- **nacimiento:** Es el atributo que contiene la fecha del nacimiento de la persona, esta debe ser un DATE en la tabla y un Datetime en la clase esta debe ser modificada para almacenar solo la facha sin las horas.
+- **telefono1:** Es el  numero telefónico de la persona, este debe ser es un BIGINT en la tabla y un LONG en la clase.
+- **telefono2:** Es otro numero telefónico de la persona, este debe ser es un BIGINT en la tabla y un LONG en la clase. 
+- **mail:** Es mail de la persona, este deber ser un VARCHAR de 60 caracteres en la tabla y un string en la clase.
+- **idDomicilio:** es el atributo que identifica el domicilio de la persona, esta es una FK y debe ser un INTEGER en la tabla y debe ser un INT16 en la clase.  
+
 #### Relaciones
-- **idTipoDocumento** Es una FK de esta tabla, y el PK de la tabla tipoDeDocumento.
-- **idDomicilio** Es un FK en esta tabla, y el PK de la tabla Domicilio.
-- **idDominioMail** Es una FK en esta tabla, y el PK de la tabla dominioMail.
-- **idNacionalidad** Es una FK en esta tabla,y PK en la tabla Ncionalidad.
+- **idTipoDocumento** Es una pfK de esta tabla, y una PK de la tabla tipoDocumento.
+- **idDomicilio** Es un FK en esta tabla, y una PK de la tabla Domicilio.
+- **idNacionalidad** Es una FK en esta tabla,y una PK en la tabla Ncionalidad.
 
 # Secretaria
+
 ## Seguimiento
 En esta tabla almacena los eventos del alumno ejemplo un apercibimiento, un premio recibido por participar en una feria de ciencias.
 #### Atributos
-- **idObservacion:** Es el atributo que identifica la observación.
-- **legajo:** Es el atributo que contiene el legajo.
+- **libro:**
+- **folio:**
 - **observacion:** Es el atributo que contiene la descripción del evento del alumno .
 - **fecha:** Es el atributo que contiene la fecha.
 #### Relaciones
