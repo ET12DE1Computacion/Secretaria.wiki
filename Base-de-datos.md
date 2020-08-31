@@ -146,12 +146,15 @@ En esta tabla representa el apto medico del alumno .
 ## Alumno
 En esta tabla representa a un alumno.
 #### Atributos
-- **idTipoDocumento:** Es el atributo que identifica a la persona.
-- **nroDocumento:** Es el atributo que identificara el nro de documento de la persona.
-- **idCursoActual:** Es el atributo que identifica al curso actual.
-- **folio:** Es el atributo con el cual se identificara al folio del alumno, es una pfK y debe ser un TINYINT UNSIGNED en la tabla y un BYTE en la clase.
-- **libro:** Es el atributo con el cual identificaremos al libro del alumno, es una pfK y debe ser un SMALLINT UNSIGNERD en la tabla y un SHORT en la clase.
+- **idTipoDocumento:** Es el atributo que identifica al alumno, esta es una FK y debe ser un SMALLINT UNSIGNED en la tabla y un SHORT en la clase.
+- **nroDocumento:** Es el atributo que identificara el numero de documento de la persona, este es una FK y debe ser un INTEGER en la tabla y debe ser un INT16 en la clase.
+- **idCursoActual:** Es el atributo que identifica al curso actual del alumno, esta es una FK y debe ser un TINYINT en la tabla y un BYTE en la clase.
+- **folio:** Es el atributo con el cual se identificara al folio del alumno, es una PK y debe ser un TINYINT UNSIGNED en la tabla y un BYTE en la clase.
+- **libro:** Es el atributo con el cual identificaremos al libro del alumno, es una PK y debe ser un SMALLINT UNSIGNERD en la tabla y un SHORT en la clase.
 #### Relaciones
+- **idTipoDocumento:** Esta es una FK en esta tabla y una PK en la tabla TipoDocumento.
+- **nroDocumento:** Esta es una FK en esta tabla y una PK en la tabla Persona.
+- **idCursoActual:** Esta es una FK en esta tabla y una PK en la tabla Curso.
 
 
 ## Cursada
